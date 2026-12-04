@@ -87,7 +87,6 @@ if [[ "$uname" == "Darwin" ]] ; then
     export PATH="$PATH:/opt/component_tree/bin/ctree"
   fi
 fi
-export PATH="$PATH:/usr/local/sbin"
 
 if [ -f $HOME/.src_env ]; then
   source "$HOME/.src_env"
@@ -113,7 +112,7 @@ eval "$(~/.local/bin/mise activate zsh)"
 # eval "$(mise activate zsh)"
 
 # >>> zeroclaw >>>
-export PATH="/Users/praveen/.cargo/bin:$PATH"
+export PATH="$HOME/.cargo/bin:$PATH"
 # <<< zeroclaw <<<
 
 # >>> grok installer >>>

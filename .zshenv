@@ -2,6 +2,7 @@ uname=$(uname -s)
 
 # Load correct homebrew
 if [[ "$uname" == "Darwin" ]] ; then
+  : # brew shellenv lives in ~/.zprofile (must run after path_helper)
 elif grep -q '^ID=alpine' /etc/os-release; then
 elif grep -q '^ID=arch' /etc/os-release; then
 else
